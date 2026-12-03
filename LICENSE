@@ -1,0 +1,12 @@
+このリポジトリの画像 (glyphs/ の字の切り抜き) は、東京大学附属図書館「画像データ等の利用条件」によります。
+https://www.lib.u-tokyo.ac.jp/ja/library/contents/archives-top/reuse
+
+- 閲覧・印刷・ダウンロード・複製・改変・二次利用 (非営利・商業とも) は、申請なしで認められています (CC BY 相当)。
+- 使うときは、所蔵機関名 (大学名・図書館名) を表示してください。
+- 改変したとき (切り抜き・縮小を含む) は、そのことを表示してください。改変したものを、東京大学の図書館が作った・公開したかのように見せないでください。
+
+The images in glyphs/ are provided under the University of Tokyo Library "Use of Digital Contents" terms
+(equivalent to CC BY): indicate the holding library and that the images were modified (cropped).
+
+README.md and the JSON files (glyphs/glyphs.json, meta.json) are dedicated to the public domain under CC0 1.0:
+https://creativecommons.org/publicdomain/zero/1.0/

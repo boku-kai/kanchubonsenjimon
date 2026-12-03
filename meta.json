@@ -1,0 +1,41 @@
+{
+ "id": "w025",
+ "repo": "kanchubonsenjimon",
+ "repository": "https://github.com/boku-kai/kanchubonsenjimon",
+ "title": "関中本千字文",
+ "writer": "智永",
+ "script": "楷書・草書",
+ "era": "隋",
+ "country": "中国",
+ "license": {
+  "images": "東京大学附属図書館「画像データ等の利用条件」",
+  "url": "https://www.lib.u-tokyo.ac.jp/ja/library/contents/archives-top/reuse",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 2000,
+  "books": [
+   {
+    "book": "関中本 真草千字文 (拓本)",
+    "year": "",
+    "source": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/e281ae55-35d4-7f26-7c79-837db3d3115e",
+    "holder": "東京大学附属図書館 アジア研究図書館",
+    "count": 2000,
+    "scripts": {
+     "楷書": 1000,
+     "草書": 1000
+    }
+   }
+  ]
+ },
+ "card": {
+  "file": "card.jpg",
+  "source": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/e281ae55-35d4-7f26-7c79-837db3d3115e",
+  "license": "CC BY 4.0 相当 (東京大学附属図書館の利用条件)",
+  "artist": "",
+  "credit": "東京大学附属図書館アジア研究図書館上廣倫理財団寄付研究部門 (U-PARL)"
+ }
+}
